@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>João Pedro Schmitz | Desenvolvedor Full Stack com IA</title>
+<meta name="description" content="Desenvolvedor Full Stack com foco em IA aplicada. Sistemas web em produção com usuários reais. Disponível para vagas de desenvolvimento.">
+<meta property="og:title" content="João Pedro Schmitz | Desenvolvedor Full Stack com IA">
+<meta property="og:description" content="Sistemas web com IA em produção. Disponível para vagas de desenvolvimento.">
+<meta property="og:image" content="https://jeipidevs.github.io/foto.jpg">
+<meta property="og:url" content="https://jeipidevs.github.io/">
+<meta property="og:type" content="profile">
+<link rel="canonical" href="https://jeipidevs.github.io/">
+<link rel="icon" href="foto.jpg">
+<style>
+  :root {
+    --bg: #0d1117; --card: #161b22; --line: #2a313c; --text: #e6edf3;
+    --muted: #9aa4b2; --accent: #3fb950; --accent-soft: rgba(63,185,80,.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 16px/1.55 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh; padding: 40px 18px 56px;
+  }
+  main { max-width: 520px; margin: 0 auto; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+
+  header { text-align: center; }
+  .foto { width: 112px; height: 112px; border-radius: 50%; border: 2px solid var(--line); display: block; margin: 0 auto 16px; }
+  h1 { font-size: 1.6rem; letter-spacing: -.01em; }
+  .cargo { color: var(--muted); margin-top: 2px; }
+  .status {
+    display: inline-flex; align-items: center; gap: 8px; margin-top: 14px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(63,185,80,.35);
+    padding: 5px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600;
+  }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .local { color: var(--muted); font-size: .85rem; margin-top: 8px; }
+
+  nav { display: grid; gap: 10px; margin: 28px 0 8px; }
+  nav a {
+    display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text);
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px; font-weight: 600; transition: border-color .15s, transform .15s;
+  }
+  nav a:hover, nav a:focus-visible { border-color: var(--accent); transform: translateY(-1px); outline: none; }
+  nav a.principal { background: var(--accent); color: #04130a; border-color: var(--accent); }
+  nav svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+  nav span.sub { margin-left: auto; font-weight: 400; font-size: .8rem; color: var(--muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  @media (max-width: 400px) { nav span.sub.longo { display: none; } }
+  nav a.principal span.sub { color: #0b3d18; }
+
+  section { margin-top: 30px; }
+  h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-bottom: 10px; }
+  p + p { margin-top: 8px; }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .item + .item { margin-top: 10px; }
+  .item h3 { font-size: 1rem; }
+  .item .meta { color: var(--muted); font-size: .82rem; }
+  .item p { color: #c9d1d9; font-size: .92rem; margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips li { list-style: none; font-size: .8rem; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: #c9d1d9; }
+  footer { margin-top: 36px; text-align: center; color: var(--muted); font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="foto" src="foto.jpg" alt="Foto de João Pedro Schmitz" width="112" height="112">
+    <h1>João Pedro Schmitz</h1>
+    <p class="cargo">Desenvolvedor Full Stack · IA aplicada</p>
+    <p class="status">Disponível para vagas de desenvolvimento</p>
+    <p class="local">Xangri-lá/RS · aberto a remoto</p>
+  </header>
+
+  <nav aria-label="Contatos">
+    <a class="principal" href="https://www.linkedin.com/in/devjoaoschmitz" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      LinkedIn <span class="sub">experiência completa</span>
+    </a>
+    <a href="https://github.com/Jeipidevs" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+      GitHub <span class="sub mono">Jeipidevs</span>
+    </a>
+    <a href="mailto:contato.joaoschmitz@gmail.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13zm2 .9v.3l8 5.2 8-5.2v-.3H4zm16 2.6-7.46 4.85a1 1 0 0 1-1.08 0L4 9v9h16V9z"/></svg>
+      E-mail <span class="sub longo">contato.joaoschmitz@gmail.com</span>
+    </a>
+    <a href="https://wa.me/5551998196232?text=Oi%2C%20Jo%C3%A3o!%20Vi%20seu%20perfil%20profissional." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5z"/></svg>
+      WhatsApp <span class="sub">(51) 99819-6232</span>
+    </a>
+  </nav>
+
+  <section>
+    <h2>Sobre</h2>
+    <p>Desenvolvo sistemas web com IA que estão em produção, com usuários reais todos os dias: CRMs, agentes de atendimento no WhatsApp e automações de processos.</p>
+    <p>Trabalho do banco de dados à interface, incluindo integrações de API e deploy em VPS com Docker. Busco uma vaga de desenvolvimento para crescer em time.</p>
+  </section>
+
+  <section>
+    <h2>Experiência</h2>
+    <div class="item">
+      <h3>Desenvolvedor Full Stack autônomo</h3>
+      <p class="meta">desde jan/2026</p>
+      <p>Sistemas sob medida para imobiliárias, clínicas e estúdios: arquitetura, código, integrações com WhatsApp e IA, deploy e manutenção.</p>
+    </div>
+    <div class="item">
+      <h3>Desenvolvedor Full Stack · RE/MAX&nbsp;VIP&nbsp;I</h3>
+      <p class="meta">jan a ago/2026</p>
+      <p>CRM imobiliário próprio (VipHub) usado pelos corretores no dia a dia: funil Kanban, agenda, carteira de imóveis e recrutamento com agente de IA.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projetos em produção</h2>
+    <div class="item">
+      <h3>VipHub</h3>
+      <p>CRM da RE/MAX VIP I com a agente de IA Isa para recrutamento e dossiê de certidões lido por IA.</p>
+    </div>
+    <div class="item">
+      <h3>Life Endo OS</h3>
+      <p>CRM clínico com a assistente BIA no WhatsApp e integração com o ERP da clínica, desenhado sob a LGPD.</p>
+    </div>
+    <div class="item">
+      <h3>Ekoz</h3>
+      <p>Comunidade profissional paga: feed, área de membros, marketplace, eventos e videochamada.</p>
+    </div>
+    <div class="item">
+      <h3>Laços de Afeto</h3>
+      <p>Agenda de salas usada por 10 profissionais de saúde mental.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Stack</h2>
+    <ul class="chips mono">
+      <li>TypeScript</li><li>Next.js</li><li>React</li><li>Node.js</li><li>Python</li><li>FastAPI</li>
+      <li>PostgreSQL</li><li>Supabase</li><li>Prisma</li><li>Docker</li><li>Claude API</li><li>LLMs e agentes</li>
+      <li>MCP</li><li>n8n</li><li>WhatsApp API</li><li>Tailwind</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Estudando agora</h2>
+    <div class="item">
+      <h3>Anthropic Academy</h3>
+      <p>Claude Code, Model Context Protocol e Claude API (trilha de dez/2026 a jan/2027).</p>
+    </div>
+  </section>
+
+  <footer>© 2026 João Pedro Schmitz</footer>
+</main>
+</body>
+</html>
